@@ -57,6 +57,7 @@ namespace УП1
             lb1.Items.Clear();
             lb1.Items.Add("Участие в балу:");
             lb1.Items.Add($"Имя - {princess.Name}\nКоролевство - {princess.Country}\nПоручения: {princess.Porucheniya}\nНастроение: {princess.Mood}\nКрасота: {princess.Beauty}");
+            MessageBox.Show("Привет");
         }
 
         // Перезагрузка
