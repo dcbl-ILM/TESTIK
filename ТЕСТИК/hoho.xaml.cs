@@ -25,6 +25,7 @@ namespace ТЕСТИК
         }
         private void btn1(object sended, RoutedEventArgs e)
         {
+            //Всем ку
             double a, b, c, d;
             a = double.Parse(tb1.Text);
             b = double.Parse(tb2.Text);
